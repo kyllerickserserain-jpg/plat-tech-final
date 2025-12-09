@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panacalan Island Sand Bar</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fdf5e6; /* Light sandy color */
+        }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #f4a460; /* Sandy brown */
+            color: white;
+            padding: 10px 0;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #FFD700; /* Gold hover */
+        }
+        #hero {
+            background-image: url("./sandbar-nm.jpg"); /* Placeholder: Sandy beach and water */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        #hero h1 {
+            font-size: 3em;
+            margin: 0;
+            z-index: 1;
+            position: relative;
+        }
+        #hero p {
+            font-size: 1.2em;
+            z-index: 1;
+            position: relative;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section h2 {
+            color: #daa520; /* Goldenrod for sandy theme */
+            border-bottom: 2px solid #FFD700;
+            padding-bottom: 10px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .gallery img {
+            width: calc(50% - 15px); /* 2 images per row on larger screens */
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .review {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #f4a460;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            #hero h1 { font-size: 2em; }
+            nav ul li { display: block; margin: 10px 0; }
+            .gallery img { width: 100%; } /* Stack images on mobile */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#history">History/Facts</a></li>
+                <li><a href="#tips-for-visiting">Tips for Visiting</a></li>
+                <li><a href="#why-you-should-go">Why you should go</a></li>
+                <li><a href="#how-to-get">How to Get There</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Personal Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div>
+            <h1>Experience the Panacalan Island Sand Bar</h1>
+            <p>A Natural Wonder of Shifting Sands and Serene Waters</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <h3>Description</h3>
+        <p>The Panacalan Island Sand Bar is a stunning natural phenomenon located on Panacalan Island in the Hundred Islands National Park, Pangasinan, Philippines. This ephemeral sandbar emerges during low tide, creating a shimmering walkway of white sand that connects Panacalan to nearby islands like Governor's Island. Surrounded by turquoise waters, it's a breathtaking display of nature's artistry.</p>
+        <h3>Reason Why People Should Go There</h3>
+        <p>Visitors are captivated by the sandbar's magical appearance, offering a unique opportunity for Instagram-worthy photos, peaceful walks, and immersion in marine beauty. It's ideal for adventurers, photographers, and families seeking a tranquil escape, while promoting eco-awareness and sustainable tourism in a protected area.</p>
+        <h3>When is the Best Time to Go There</h3>
+        <p>The best time to witness the sandbar is during low tide in the dry season (November to April), when tides are predictable and weather is clear. Check tide schedules (available online or at the park) as it disappears during high tide. Avoid the rainy season (May to October) due to unpredictable tides and potential storms.</p>
+    </section>
+
+    <section id="history">
+        <h2>History/Facts</h2>
+        <p>The Panacalan Island Sand Bar is a geological marvel with ties to the region's natural history. Key facts include:</p>
+        <ul>
+            <li>Formed by tidal movements and sediment deposits in the Lingayen Gulf, part of the Hundred Islands' limestone karst landscape.</li>
+            <li>Historically, it has served as a natural bridge for locals and explorers, with mentions in early Philippine folklore and navigation.</li>
+            <li>Declared part of Hundred Islands National Park in 1940, protecting its biodiversity and preventing overdevelopment.</li>
+            <li>Known for its shifting nature; the sandbar can extend up to 200-300 meters during optimal low tides.</li>
+            <li>Supports marine life and bird species; it's a hotspot for eco-tourism and conservation efforts.</li>
+        </ul>
+   
+
+<section id="tips-for-visiting">
+<h2>Tips for Visiting</h2>
+<li><strong>Jump-off Point:</strong> Start your journey from Tondol White Sand Beach in Anda, Pangasinan, by hiring a boat.</li>
+<li><strong>Pack Essentials:</strong> There are no stores, trees, or cottages on the island, so bring your own food, water, and a tent if you plan to stay.
+</li>
+<li><strong>Cash is Key:</strong> ATMs might be scarce, so carry enough cash.
+Low Tide is Best: Time your visit for low tide to experience the full glory of the sandbar.</li>
+</section>
+
+
+
+<section id="why-you-should-go">
+    <h2>Why you should go</h2>
+<li>Walk across the iconic Panacalan Island Sandbar that offers stunning views of ivory white sands and crystal clear waters.</li>
+<li>Experience knee-deep turquoise waters perfect for swimming throughout the day.</li>
+<li>Enjoy the hospitality of the locals who make visitors feel welcome on this picturesque island.</li>
+</section>
+
+    <section id="how-to-get">
+        <h2>How to Get There (From Dagupan)</h2>
+        <p>Dagupan is about 60-70 km from Alaminos (the jump-off point for Hundred Islands). From there, boat to Panacalan Island. Options include:</p>
+        <ul>
+            <li><strong>By Car/Taxi:</strong> Drive to Alaminos via the Lingayen-Alaminos Road (about 1 hour). Rent a car or use Grab for ~PHP 800-1,200. Park at Lucap Wharf.</li>
+            <li><strong>By Bus:</strong> Take a Victory Liner or Five Star bus from Dagupan to Alaminos (1.5-2 hours, ~PHP 150-200).</li>
+            <li><strong>By Jeepney/Tricycle:</strong> Local transport from Dagupan to Alaminos (2 hours, ~PHP 100-150).</li>
+        </ul>
+        <p>From Lucap Wharf, hire a boat for island hopping (PHP 1,500-2,500 for a group, 30-45 minutes to Panacalan). Time your visit for low tide (check apps like Tide Charts). Use Google Maps for navigation; park hours are 6 AM-6 PM.</p>
+    </section>
+
+    <section id="activities">
+        <h2>Activities</h2>
+        <p>Engage in tide-dependent adventures. Fees are approximate and subject to change:</p>
+        <ul>
+            <li><strong>Walk the Sandbar:</strong> The main attraction is the vast, white sandbar that appears during low tide, ideal for leisurely strolls and photos.</li>
+            <li><strong>Swimming & Sunbathing:</strong> Enjoy the clear, shallow turquoise waters for a refreshing dip.</li>
+            <li><strong>Snorkeling:</strong> Explore the underwater world to spot sea urchins and starfish.</li>
+            <li><strong>Island Hopping:</strong> Often combined with visits to nearby spots like Cory Island and Macaleeng Salt Farm as part of a boat tour from Tondol.</li>
+        </ul>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <p>Explore stunning visuals of the Panacalan Island Sand Bar.</p>
+        <div class="gallery">
+            <img src="./1.jpg" alt="Sandbar at low tide">
+            <img src="./2.jpg" alt="Turquoise waters around the sandbar">
+            <img src="./3.jpg" alt="People walking on the sandbar">
+            <img src="./4.jpg" alt="Sunset over the sandbar">      
+        </div>
+    </section>
+
+    <section id="reviews">
+        <h2>Personal Reviews</h2>
+        <div class="review">
+            <h3>Kylle Rickser C. Serain</h3>
+            <p>"Walking the Panacalan Sand Bar at low tide was surreal—like stepping on water! The views are magical, and it's perfect for photos. A must-do in Hundred Islands."</p>
+        </div>
+        <div class="review">
+            <h3>Lei Kaizer C. Gamboa</h3>
+            <p>"Love the white sandbar and clear water. This place is good for relaxing Perfect for pictures, drone shots, and chill beach vibes."</p>
+            <p>"But there’s No stores, no toilets, no shade, no restaurants. So visitors must bring their own water, food, and umbrellas."<p>
+        </div>
+        <div class="review">
+            <h3>Johnny C. Velasquez</h3>
+            <p>"Arrive at the beach mid-afternoon, spread a mat under a palm tree, and just listen to the waves crash. Sip cold coconut water while watching clouds drift by—no phone, no thoughts, just you and the sea. As the sun starts to set, walk barefoot on the wet sand, feeling the cool water on your feet. Capture one quick photo of the pink-orange sky, then sit still to watch the sun disappear completely. Leave feeling light and calm."</p>
+        </div>
+        <div class="review">
+            <h3>Mark Lester D. Cano</h3>
+            <p>"Very relaxing island to hop in. From Dagupan, it took us about 3 hours."</p>
+            <p>"The sand is white though not fine, water level around the island is child friendly, mostly knee deep through out the day.Can be access via macalaeeng fish port. Its more like a sand bar rather than an island, i suggest bring a tent and your food as there is no trees, cottages and store. the locals are accomodating and hospitable. "</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Panacalan Island Sand Bar Website. Created by Kylle Rickser, Lei Kaizer, Johnny Velasquez, Mark Lester Cano.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for nav links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
